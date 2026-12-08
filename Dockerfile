@@ -10,8 +10,9 @@ RUN bun install --frozen-lockfile
 COPY . .
 RUN bun run build:client
 
-# O banco SQLite fica no volume /app/data (não vai para a imagem)
-VOLUME /app/data
+# O banco SQLite fica no volume /app/data do Railway (não vai para a imagem)
+# Obs.: o Railway não aceita a instrução VOLUME no Dockerfile — o volume
+# é criado na aba Volumes do painel, com o caminho /app/data.
 ENV NODE_ENV=production
 ENV PORT=3000
 ENV HOST=0.0.0.0
