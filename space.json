@@ -1,0 +1,9 @@
+{
+  "description": "A membership app for Laboratório do Samba associates who pay monthly and receive discounts, tickets and other advantages in the samba and pagode scene.",
+  "entry": "client/dist/index.html",
+  "managedCronJobs": [],
+  "name": "SAMBA PASS",
+  "platformVersion": 31,
+  "runtime": "typescript",
+  "slug": "laboratorio-do-samba-app-de-associados"
+}

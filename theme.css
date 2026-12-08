@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Archivo:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+  --text-4xl: 36px;
+  --text-4xl--line-height: 40px;
+  --text-5xl: 48px;
+  --text-5xl--line-height: 52px;
+  --font-display: "Bebas Neue", "Archivo", sans-serif;
+  --font-sans: "Archivo", system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: #faf3ea;
+  --surface: #fffaf3;
+  --surface-2: #f3e7d7;
+  --text: #241a14;
+  --dim: #7d6a58;
+  --border: #e6d5bf;
+  --accent: #c1272d;
+  --accent-strong: #9c1c22;
+  --gold: #e8a33d;
+  --gold-soft: #f7dfae;
+  --ink: #171210;
+  --radius: 14px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface-2);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #171210;
+    --surface: #241b16;
+    --surface-2: #2e231b;
+    --text: #f7ead9;
+    --dim: #b39d83;
+    --border: #40332a;
+    --accent: #e0474e;
+    --accent-strong: #c1272d;
+    --gold: #e8a33d;
+    --gold-soft: #4a3517;
+    --ink: #171210;
+  }
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: 0.04em;
+}
+
+/* Arte do Laboratório do Samba como plano de fundo: bem suave para o
+   conteúdo continuar legível por cima. */
+.app-bg-art {
+  opacity: 0.07;
+}
+
+@media (prefers-color-scheme: dark) {
+  .app-bg-art {
+    opacity: 0.13;
+  }
+}
+
+/* Phone tap targets: at least 32px tall. */
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2rem;
+  }
+}

@@ -1,0 +1,17 @@
+# SAMBA PASS — subir com Docker Compose
+# 1) cp .env.example .env  (e preencha ADMIN_PASSWORD_SHA256 e ADMIN_SESSION_SECRET)
+# 2) docker compose up -d --build
+# 3) abrir http://localhost:3000
+services:
+  samba-pass:
+    build: .
+    container_name: samba-pass
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env
+    environment:
+      - DATABASE_PATH=/app/data/samba-pass.db
+    volumes:
+      - ./data:/app/data

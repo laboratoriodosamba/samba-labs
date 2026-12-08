@@ -1,0 +1,90 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1796640286921,
+      "tag": "0001_initial",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1796640286921,
+      "tag": "0002_members_payments_partners_events_benefits",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1796640875401,
+      "tag": "0003_add_plans_and_payment_methods",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1796642331222,
+      "tag": "0004_add_coupons_and_partner_coupon_link",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1796644705884,
+      "tag": "0005_add_member_password_and_coupon_redemptions",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1796645994389,
+      "tag": "0006_add_payment_settings",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1796647748068,
+      "tag": "0007_add_plan_settings",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "6",
+      "when": 1796648249039,
+      "tag": "0008_add_plan_access_discount_partners_coupons",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "6",
+      "when": 1796649680844,
+      "tag": "0009_add_plan_specific_items",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "6",
+      "when": 1796657077171,
+      "tag": "0010_add_plan_discounts_list",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "6",
+      "when": 1796658282742,
+      "tag": "0011_add_free_ticket_grants",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "6",
+      "when": 1796662564460,
+      "tag": "0012_add_appearance_settings",
+      "breakpoints": true
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+/* Estilos mínimos do contêiner standalone (substituem o styles.css do SDK).
+   O tema visual do app (cores, fontes) continua em theme.css. */
+
+html,
+[data-generated-space-root] {
+  height: 100%;
+  min-height: 100%;
+}
+
+[data-generated-space-root] {
+  inset: 0;
+  overflow: auto;
+  position: fixed;
+}
+
+.hatch-space-root[data-hatch-space-root] {
+  box-sizing: border-box;
+  min-height: 100%;
+  min-height: 100dvh;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  background: var(--bg, #faf3ea);
+  color: var(--text, #241a14);
+}
